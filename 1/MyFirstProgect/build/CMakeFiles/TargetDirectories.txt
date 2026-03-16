@@ -1,0 +1,3 @@
+/Users/daragolikova/Desktop/Базовое программирование на с++/CMake/MyFirstProgect/build/CMakeFiles/MyFirstProject.dir
+/Users/daragolikova/Desktop/Базовое программирование на с++/CMake/MyFirstProgect/build/CMakeFiles/edit_cache.dir
+/Users/daragolikova/Desktop/Базовое программирование на с++/CMake/MyFirstProgect/build/CMakeFiles/rebuild_cache.dir
